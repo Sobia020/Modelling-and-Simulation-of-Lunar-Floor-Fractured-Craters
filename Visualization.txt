@@ -1,0 +1,10 @@
+# Visualization Guide
+
+## Using ParaView
+1. Load `.xdmf` files from `output/caseX/`.
+2. Top-Down: Slice at z=0.18, Contour phi=0.75.
+3. Side View: Slice (1, 0, 0), Warp by Vector, color by phi.
+4. Stress: Combine displacement/stress, color by VonMisesStress.
+
+## Tips
+Adjust slices for case depth; save animations for evolution.
